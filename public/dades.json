@@ -1,6 +1,6 @@
 {
- "modificat": "2026-12-26T12:05:03Z",
- "consultat": "2026-12-26T12:53:01Z",
+ "modificat": "2026-12-26T15:55:03Z",
+ "consultat": "2026-12-26T18:00:35Z",
  "simbols": {
   "1": "sol",
   "2": "sol i núvols alts",
@@ -157,6 +157,11 @@
     ],
     "mar": [
      [
+      52,
+      1.2511,
+      40.9796
+     ],
+     [
       53,
       3.3749,
       42.4904
@@ -180,14 +185,17 @@
       53,
       3.3656,
       41.926
-     ],
-     [
-      52,
-      1.2511,
-      40.9796
      ]
     ],
     "vent": [
+     [
+      315,
+      15,
+      3,
+      4,
+      0.9862,
+      40.8144
+     ],
      [
       45,
       10,
@@ -219,14 +227,6 @@
       4,
       1.5992,
       41.0863
-     ],
-     [
-      315,
-      15,
-      3,
-      4,
-      0.9862,
-      40.8144
      ]
     ]
    },
@@ -287,19 +287,9 @@
       41.9689
      ],
      [
-      1,
-      0.5628,
-      41.7051
-     ],
-     [
       3,
       2.7089,
       41.6898
-     ],
-     [
-      1,
-      1.0602,
-      41.5384
      ],
      [
       1,
@@ -335,6 +325,16 @@
       2,
       1.4972,
       41.9741
+     ],
+     [
+      3,
+      1.0564,
+      41.5545
+     ],
+     [
+      12,
+      0.5924,
+      41.6118
      ]
     ],
     "mar": [
@@ -371,30 +371,6 @@
     ],
     "vent": [
      [
-      135,
-      5,
-      2,
-      3,
-      2.4253,
-      41.355
-     ],
-     [
-      135,
-      5,
-      2,
-      3,
-      1.6421,
-      41.051
-     ],
-     [
-      0,
-      10,
-      2,
-      4,
-      3.2609,
-      42.6954
-     ],
-     [
       45,
       5,
       2,
@@ -425,6 +401,30 @@
       3,
       0.6036,
       40.3345
+     ],
+     [
+      135,
+      5,
+      2,
+      3,
+      2.4253,
+      41.355
+     ],
+     [
+      135,
+      5,
+      2,
+      3,
+      1.6421,
+      41.051
+     ],
+     [
+      0,
+      10,
+      2,
+      4,
+      3.2609,
+      42.6954
      ]
     ]
    },
@@ -432,7 +432,7 @@
     "estatDelCel": "El cel romandrà serè o poc ennuvolat en general. Amb tot, a punts de Ponent hi haurà estrats baixos o bancs de boira, que transitòriament minvaran a partir de migdia. A més, a partir de migdia es podrà formar algun núvol baix aïllat a punts de la meitat nord del litoral.",
     "precipitacions": "No s'espera precipitació.",
     "temperatures": "Inversió tèrmica extremadament acusada. La temperatura màxima serà lleugerament més alta a Ponent, al Pirineu i altres punts de l'interior, i lleugerament o moderadament més baixa al quadrant nord-est i a la resta del litoral i prelitoral. A la resta del territori serà similar.",
-    "visibilitat": "La visibilitat serà excel·lent arreu, tret de punts de Ponent on hi haurà bancs de boira que transitòriament desapareixeran a partir de migdia. A més, fins a mig matí també n'hi haurà de locals en altres fondalades i valls de la meitat nord del país.",
+    "visibilitat": "La visibilitat serà excel·lent arreu, tret de punts de Ponent on hi haurà bancs de boira que transitòriament desapareixeran a partir de migdia, tot i aixi a punts del Pla de Llida persisitrà la boira tota la jornada.",
     "vent": "A primera hora del dia bufarà vent de component nord i oest entre fluix i moderat amb algun cop fort al litoral, si bé al terç sud i a l'extrem nord-est el mestral i la tramuntana persistiran fins a migdia. Amb el pas de les hores s'establirà vent de component nord i est fluix amb cops moderats. A la resta del país serà fluix i de direcció variable al llarg del dia."
    }
   },
@@ -710,6 +710,16 @@
       41.7195
      ],
      [
+      20,
+      1.7233,
+      42.4798
+     ],
+     [
+      2,
+      1.5164,
+      41.4645
+     ],
+     [
       3,
       2.9807,
       41.9847
@@ -758,16 +768,6 @@
       3,
       1.1558,
       41.7854
-     ],
-     [
-      20,
-      1.7233,
-      42.4798
-     ],
-     [
-      2,
-      1.5164,
-      41.4645
      ]
     ],
     "mar": [
@@ -1078,6 +1078,36 @@
     ],
     "cel": [
      [
+      20,
+      1.3631,
+      42.5979
+     ],
+     [
+      3,
+      1.8357,
+      42.433
+     ],
+     [
+      1,
+      1.7902,
+      41.7037
+     ],
+     [
+      2,
+      2.1994,
+      41.8891
+     ],
+     [
+      1,
+      2.6725,
+      41.627
+     ],
+     [
+      1,
+      3.0993,
+      42.3269
+     ],
+     [
       3,
       2.4472,
       42.2188
@@ -1151,36 +1181,6 @@
       2,
       1.4062,
       41.1787
-     ],
-     [
-      20,
-      1.3631,
-      42.5979
-     ],
-     [
-      3,
-      1.8357,
-      42.433
-     ],
-     [
-      1,
-      1.7902,
-      41.7037
-     ],
-     [
-      2,
-      2.1994,
-      41.8891
-     ],
-     [
-      1,
-      2.6725,
-      41.627
-     ],
-     [
-      1,
-      3.0993,
-      42.3269
      ]
     ],
     "mar": [
