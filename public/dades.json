@@ -1,6 +1,6 @@
 {
- "modificat": "2027-01-01T15:55:04Z",
- "consultat": "2027-01-01T17:18:27Z",
+ "modificat": "2027-01-02T13:05:04Z",
+ "consultat": "2027-01-02T13:31:35Z",
  "simbols": {
   "1": "sol",
   "2": "sol i núvols alts",
@@ -42,500 +42,13 @@
  },
  "dies": [
   {
-   "data": "2027-01-01",
-   "mati": {
-    "tendencia": [
-     "tg",
-     -1
-    ],
-    "cel": [
-     [
-      12,
-      1.0913,
-      41.6596
-     ],
-     [
-      20,
-      1.8999,
-      42.0447
-     ],
-     [
-      3,
-      1.4289,
-      42.2705
-     ],
-     [
-      3,
-      2.117,
-      42.3808
-     ],
-     [
-      2,
-      2.2147,
-      41.6876
-     ],
-     [
-      3,
-      2.9182,
-      42.2982
-     ],
-     [
-      3,
-      1.0416,
-      41.3277
-     ],
-     [
-      3,
-      0.9051,
-      41.0278
-     ],
-     [
-      3,
-      2.5421,
-      41.9988
-     ],
-     [
-      27,
-      0.8095,
-      42.7817
-     ],
-     [
-      3,
-      0.9011,
-      42.0565
-     ],
-     [
-      3,
-      1.3364,
-      41.7993
-     ],
-     [
-      2,
-      0.5647,
-      41.5763
-     ],
-     [
-      1,
-      0.3773,
-      41.1316
-     ],
-     [
-      1,
-      2.0568,
-      41.3559
-     ],
-     [
-      1,
-      2.7132,
-      41.7064
-     ],
-     [
-      26,
-      0.9181,
-      42.4423
-     ],
-     [
-      26,
-      1.3595,
-      42.6202
-     ],
-     [
-      3,
-      1.615,
-      41.5078
-     ],
-     [
-      12,
-      0.7669,
-      41.9071
-     ],
-     [
-      2,
-      0.4693,
-      40.6563
-     ],
-     [
-      20,
-      0.5068,
-      42.8984
-     ],
-     [
-      2,
-      1.6154,
-      41.188
-     ],
-     [
-      11,
-      2.1945,
-      42.1243
-     ],
-     [
-      12,
-      1.7491,
-      41.8229
-     ],
-     [
-      2,
-      3.0072,
-      41.9237
-     ],
-     [
-      12,
-      1.2481,
-      42.0701
-     ]
-    ],
-    "mar": [
-     [
-      53,
-      1.2728,
-      40.9093
-     ],
-     [
-      52,
-      0.6917,
-      40.4971
-     ],
-     [
-      52,
-      3.3265,
-      42.1666
-     ],
-     [
-      52,
-      1.9762,
-      41.1507
-     ],
-     [
-      52,
-      2.74,
-      41.5074
-     ]
-    ],
-    "vent": [
-     [
-      270,
-      20,
-      3,
-      5,
-      0.99,
-      40.8641
-     ],
-     [
-      270,
-      20,
-      3,
-      5,
-      1.631,
-      41.0938
-     ],
-     [
-      270,
-      15,
-      3,
-      4,
-      2.4152,
-      41.3373
-     ],
-     [
-      225,
-      10,
-      2,
-      4,
-      3.2352,
-      41.7627
-     ],
-     [
-      180,
-      15,
-      3,
-      4,
-      3.3719,
-      42.5003
-     ]
-    ]
-   },
-   "tarda": {
-    "tendencia": [
-     "tx",
-     -1
-    ],
-    "cel": [
-     [
-      2,
-      0.9278,
-      41.0289
-     ],
-     [
-      2,
-      1.5925,
-      41.2373
-     ],
-     [
-      12,
-      1.6872,
-      42.3288
-     ],
-     [
-      20,
-      1.4195,
-      42.191
-     ],
-     [
-      3,
-      2.7584,
-      41.7011
-     ],
-     [
-      3,
-      2.1588,
-      41.4619
-     ],
-     [
-      31,
-      1.795,
-      42.4628
-     ],
-     [
-      11,
-      1.0639,
-      42.5353
-     ],
-     [
-      3,
-      1.9929,
-      42.1783
-     ],
-     [
-      3,
-      0.6502,
-      41.6465
-     ],
-     [
-      6,
-      0.8256,
-      42.749
-     ],
-     [
-      2,
-      0.3284,
-      40.925
-     ],
-     [
-      20,
-      1.4244,
-      41.8562
-     ],
-     [
-      3,
-      3.0059,
-      42.0107
-     ],
-     [
-      3,
-      2.0393,
-      41.8509
-     ],
-     [
-      3,
-      2.5389,
-      42.0303
-     ],
-     [
-      2,
-      0.5673,
-      41.2344
-     ],
-     [
-      3,
-      3.0528,
-      42.4024
-     ],
-     [
-      3,
-      1.3509,
-      41.559
-     ],
-     [
-      2,
-      0.5566,
-      40.6416
-     ],
-     [
-      20,
-      0.8071,
-      41.9966
-     ],
-     [
-      32,
-      1.3833,
-      42.5655
-     ],
-     [
-      30,
-      0.8893,
-      42.4143
-     ],
-     [
-      3,
-      1.0119,
-      41.3426
-     ],
-     [
-      20,
-      2.3314,
-      42.3735
-     ]
-    ],
-    "mar": [
-     [
-      53,
-      1.43,
-      41.0497
-     ],
-     [
-      52,
-      0.8982,
-      40.843
-     ],
-     [
-      60,
-      3.3035,
-      41.8201
-     ],
-     [
-      54,
-      2.3884,
-      41.2626
-     ],
-     [
-      53,
-      3.3661,
-      42.4588
-     ],
-     [
-      54,
-      3.1037,
-      41.6462
-     ],
-     [
-      53,
-      0.6548,
-      40.4943
-     ]
-    ],
-    "vent": [
-     [
-      225,
-      20,
-      3,
-      5,
-      2.7305,
-      41.5118
-     ],
-     [
-      225,
-      15,
-      3,
-      4,
-      3.4161,
-      42.1502
-     ],
-     [
-      270,
-      50,
-      null,
-      null,
-      2.4048,
-      41.7879
-     ],
-     [
-      270,
-      50,
-      null,
-      null,
-      1.8239,
-      41.546
-     ],
-     [
-      270,
-      15,
-      3,
-      4,
-      1.7834,
-      41.1231
-     ],
-     [
-      225,
-      10,
-      2,
-      4,
-      0.9891,
-      40.6548
-     ]
-    ]
-   },
-   "textos": {
-    "estatDelCel": "Cel enteranyinat pel pas de núvols alts i mitjans de nord-oest a sud-est, que durant la tarda deixaran el cel puntualment entre mig i molt ennuvolat. Hi haurà estrats baixos a punts de l'interior i del nord-est que tendiran a desaparèixer al final del matí. D'altra banda, el cel romandrà molt ennuvolat o cobert durant tota la jornada al Pirineu i Prepirineu occidental.",
-    "precipitacions": "S'espera precipitació feble al Pirineu occidental, sobretot al vessant nord; a la tarda també podrà afectar la resta de l'extrem nord de la serralada. La cota de neu se situarà al matí cap als 1.200 metres i pujarà fins als 1.800 metres a la tarda, si bé quedarà per sota al vessant sud del Pirineu. S'acumularan quantitats minses, localment poc abundants de precipitació en general, si bé a les cotes més elevades podran ser localment abundants.",
-    "temperatures": "La temperatura màxima baixarà lleugerament.",
-    "visibilitat": "La visibilitat serà entre regular i dolenta per bancs de boira matinals al nord de la depressió Central i al Prepirineu oriental fins al final del matí. A banda, al Pirineu occidental serà regular o dolenta tota la jornada. A la resta del país serà bona o excel·lent, si bé empitjorarà a les cotes altes de la resta del Pirineu durant la tarda.",
-    "vent": "S'imposarà el vent de component oest entre fluix i moderat arreu, amb alguns cops forts al litoral i prelitoral sud i central i a la tarda també en zones elevades de la Catalunya central i del prelitoral central i nord, on no es descarta algun cop molt fort (més de 70 km/h)."
-   }
-  },
-  {
    "data": "2027-01-02",
    "mati": {
     "tendencia": [
-     "tn",
+     "tg",
      1
     ],
     "cel": [
-     [
-      4,
-      2.0879,
-      42.3421
-     ],
-     [
-      4,
-      1.6636,
-      42.046
-     ],
-     [
-      4,
-      2.9861,
-      42.4063
-     ],
-     [
-      21,
-      2.557,
-      42.13
-     ],
-     [
-      21,
-      3.0304,
-      41.8776
-     ],
-     [
-      21,
-      2.559,
-      41.8437
-     ],
-     [
-      21,
-      1.5847,
-      41.2685
-     ],
-     [
-      32,
-      0.2258,
-      40.7757
-     ],
-     [
-      32,
-      0.5526,
-      41.5376
-     ],
      [
       6,
       0.8741,
@@ -543,8 +56,8 @@
      ],
      [
       32,
-      1.4036,
-      42.3951
+      1.4026,
+      42.4337
      ],
      [
       4,
@@ -552,77 +65,92 @@
       42.3354
      ],
      [
-      32,
-      1.283,
-      41.4841
+      3,
+      1.224,
+      41.6775
      ],
      [
-      32,
-      0.6274,
-      41.1861
+      3,
+      0.5482,
+      41.4833
      ],
      [
-      4,
-      0.8975,
-      41.6264
+      3,
+      0.9862,
+      41.2936
      ],
      [
-      4,
-      0.929,
-      42.018
+      3,
+      0.4244,
+      41.0951
      ],
      [
-      4,
-      0.9382,
-      41.0379
+      3,
+      0.8797,
+      40.9722
      ],
      [
-      4,
-      0.5587,
-      40.6779
+      20,
+      0.4852,
+      40.6448
      ],
      [
-      21,
-      2.5199,
-      41.6061
+      3,
+      1.5286,
+      41.2027
      ],
      [
-      21,
-      2.0825,
-      41.3997
+      3,
+      1.871,
+      41.6471
      ],
      [
-      4,
-      1.7973,
-      41.5539
+      3,
+      1.9786,
+      41.3397
      ],
      [
-      4,
-      2.0927,
-      41.9312
+      3,
+      2.4639,
+      41.8717
      ],
      [
-      4,
-      1.3494,
-      41.8165
+      3,
+      2.4737,
+      41.5744
+     ],
+     [
+      3,
+      3.0461,
+      41.9666
+     ],
+     [
+      20,
+      0.7381,
+      41.9168
+     ],
+     [
+      20,
+      1.3835,
+      42.0544
+     ],
+     [
+      20,
+      2.063,
+      42.0784
+     ],
+     [
+      20,
+      1.9993,
+      42.3643
+     ],
+     [
+      20,
+      2.6829,
+      42.2856
      ]
     ],
     "mar": [
-     [
-      54,
-      1.7916,
-      41.1307
-     ],
-     [
-      54,
-      2.7884,
-      41.5059
-     ],
-     [
-      54,
-      3.3994,
-      41.9625
-     ],
      [
       53,
       3.4024,
@@ -640,13 +168,33 @@
      ],
      [
       60,
-      3.3759,
-      41.7257
+      3.421,
+      41.8798
+     ],
+     [
+      54,
+      1.8071,
+      41.0813
+     ],
+     [
+      54,
+      2.7884,
+      41.5059
+     ],
+     [
+      54,
+      3.4295,
+      42.056
+     ],
+     [
+      55,
+      3.3105,
+      41.7092
      ],
      [
       53,
-      1.1176,
-      40.8702
+      1.0872,
+      40.8326
      ]
     ],
     "vent": [
@@ -655,24 +203,16 @@
       50,
       null,
       null,
-      1.0207,
-      41.3293
+      1.1778,
+      41.1997
      ],
      [
       270,
       50,
       null,
       null,
-      2.0455,
-      41.7004
-     ],
-     [
-      225,
-      25,
-      4,
-      6,
-      3.067,
-      41.6492
+      2.3684,
+      41.7467
      ],
      [
       225,
@@ -695,8 +235,8 @@
       20,
       3,
       5,
-      1.3996,
-      41.0292
+      3.0072,
+      41.6627
      ],
      [
       225,
@@ -705,6 +245,14 @@
       5,
       0.8321,
       40.5903
+     ],
+     [
+      270,
+      50,
+      null,
+      null,
+      1.6975,
+      41.5095
      ]
     ]
    },
@@ -715,9 +263,39 @@
     ],
     "cel": [
      [
+      2,
+      1.1343,
+      41.1519
+     ],
+     [
+      3,
+      1.4981,
+      41.9993
+     ],
+     [
+      3,
+      2.6439,
+      41.7498
+     ],
+     [
+      3,
+      0.5507,
+      41.0909
+     ],
+     [
+      3,
+      0.6392,
+      40.6521
+     ],
+     [
       31,
       0.2253,
       40.7867
+     ],
+     [
+      20,
+      3.0134,
+      42.3234
      ],
      [
       31,
@@ -745,91 +323,76 @@
       42.2322
      ],
      [
-      2,
-      1.7376,
-      41.2868
-     ],
-     [
       31,
       0.8475,
       42.3309
      ],
      [
-      2,
-      2.1575,
-      41.4889
-     ],
-     [
       3,
-      1.8718,
-      41.7393
-     ],
-     [
-      3,
-      2.5635,
-      41.6669
-     ],
-     [
-      20,
-      0.7998,
-      41.911
-     ],
-     [
-      3,
-      0.5507,
-      41.0909
-     ],
-     [
-      3,
-      0.6392,
-      40.6521
-     ],
-     [
-      20,
-      1.4472,
-      41.9656
-     ],
-     [
-      3,
-      1.078,
-      41.0848
-     ],
-     [
-      3,
-      2.3051,
-      41.9468
+      2.1782,
+      42.0616
      ],
      [
       2,
-      0.6007,
-      41.5603
+      0.5584,
+      41.5154
      ],
      [
       3,
-      1.1304,
-      41.7519
+      0.8413,
+      42.0387
      ],
      [
-      2,
-      1.2444,
-      41.3462
+      31,
+      2.9777,
+      42.007
      ],
      [
-      20,
-      3.0134,
-      42.3234
+      1,
+      1.0009,
+      41.7032
      ],
      [
-      3,
-      2.9469,
-      41.9268
+      1,
+      1.0326,
+      41.3843
+     ],
+     [
+      1,
+      1.5955,
+      41.734
+     ],
+     [
+      1,
+      2.1979,
+      41.7729
+     ],
+     [
+      1,
+      1.8274,
+      41.5108
+     ],
+     [
+      1,
+      2.2162,
+      41.4756
+     ],
+     [
+      1,
+      1.5551,
+      41.2378
      ]
     ],
     "mar": [
      [
       54,
-      3.214,
-      41.6986
+      3.3824,
+      42.2131
+     ],
+     [
+      55,
+      3.2367,
+      41.7429
      ],
      [
       54,
@@ -853,18 +416,8 @@
      ],
      [
       60,
-      2.664,
-      41.489
-     ],
-     [
-      60,
-      3.4495,
-      41.7475
-     ],
-     [
-      54,
-      3.423,
-      42.1827
+      2.7224,
+      41.5333
      ]
     ],
     "vent": [
@@ -889,32 +442,32 @@
       null,
       2,
       3,
-      3.3921,
-      41.9845
+      2.9936,
+      41.6603
      ],
      [
       315,
       50,
       null,
       null,
-      0.9115,
-      41.3164
+      1.5433,
+      41.4858
      ],
      [
       315,
       50,
       null,
       null,
-      0.3379,
-      40.8694
+      0.8097,
+      41.0831
      ],
      [
       270,
       20,
       3,
       5,
-      2.9349,
-      41.5611
+      2.5548,
+      41.384
      ],
      [
       270,
@@ -923,15 +476,31 @@
       5,
       1.9373,
       41.1321
+     ],
+     [
+      null,
+      null,
+      2,
+      4,
+      3.3711,
+      42.0229
+     ],
+     [
+      0,
+      10,
+      2,
+      4,
+      3.3707,
+      42.0234
      ]
     ]
    },
    "textos": {
-    "estatDelCel": "De matinada i durant el matí, augmentarà la nuvolositat fins a quedar el cel entre molt ennuvolat i cobert arreu, per núvols de tipus alt i mitjà. A partir de migdia s'obriran algunes clarianes. Tot i això, al Pirineu i punts del nord-est es mantindrà entre mig i molt ennuvolat durant la tarda.",
-    "precipitacions": "Al final de la matinada i durant el matí s'espera precipitació feble i dispersa al terç oest, més probable a la serralada prelitoral sud i al Pirineu occidental. A partir de la tarda la precipitació es restringirà al Pirineu, sobretot a l'extrem nord, i al massís del Port, si bé també s'esperen alguns ruixats aïllats a l'extrem nord-est. La quantitat de precipitació acumulada serà minsa o poc abundant en general, localment abundant a cotes mitjanes i altes del vessant nord del Pirineu. La cota de neu s'iniciarà al voltant dels 1.800 metres i anirà baixant fins a situar-se al final del dia entorn dels 800 metres.",
+    "estatDelCel": "Cel entre molt ennuvolat i cobert arreu, per núvols de tipus alt i mitjà. A partir de migdia s'obriran algunes clarianes. Tot i això, al Pirineu, a punts del nord-est i de l'extrem sud es mantindrà entre mig i molt ennuvolat durant la tarda.",
+    "precipitacions": "Durant el matí s'espera precipitació al Pirineu occidental; a partir de la tarda se n'espera a l'extrem nord del Pirineu, al massís del Port i a l'extrem nord-est. La precipitació serà d'intensitat feble en general i acumularà quantitats minses o poc abundants, tret de les cotes mitjanes i altes del vessant nord del Pirineu on localment podrà ser abundant. La cota de neu s'iniciarà al voltant dels 1.600 metres i anirà baixant fins a situar-se al final del dia entorn dels 800 metres.",
     "temperatures": "La temperatura mínima i màxima pujaran entre lleugerament i moderadament; la mínima en alguns casos es donarà al final del dia.",
     "visibilitat": "Visibilitat bona en general, i excel·lent durant la tarda. Tot i això, durant la primera meitat del dia serà entre regular i dolenta a zones elevades de la meitat oest, i durant la tarda continuarà dolenta al Pirineu i Prepirineu occidental, sobretot a cotes elevades i especialment al vessant nord.",
-    "vent": "S'imposarà el vent de component oest moderat amb cops forts i alguns de molt forts, sobretot a zones elevades del prelitoral. Durant la tarda, les ratxes més fortes es concentraran al sud del Principat, alhora que el vent girarà a components nord i oest. A partir de mitja tarda entrarà tramuntana al nord de la Costa Brava amb cops forts o molt forts, mentre que a cotes baixes l'interior del quadrant nord-est el vent quedarà fluix i de direcció variable."
+    "vent": "S'imposarà el vent de component oest moderat amb cops forts, i alguns de molt forts (més de 70 km/h) al prelitoral i litoral central i sud i punts de la Catalunya central. Durant la tarda, les ratxes més fortes es concentraran al sud del Principat, alhora que el vent girarà a components nord i oest. A partir de mitja tarda entrarà tramuntana al nord de la Costa Brava amb cops forts o molt forts, mentre que a cotes baixes l'interior del quadrant nord-est i valls del Prepirineu el vent quedarà fluix i de direcció variable."
    }
   },
   {
@@ -943,9 +512,19 @@
     ],
     "cel": [
      [
+      2,
+      1.3891,
+      41.1612
+     ],
+     [
       1,
-      2.9553,
-      42.3511
+      3.0441,
+      41.9711
+     ],
+     [
+      3,
+      2.1273,
+      42.2368
      ],
      [
       27,
@@ -954,83 +533,23 @@
      ],
      [
       26,
-      1.2971,
-      42.5602
+      1.3622,
+      42.6327
      ],
      [
       20,
-      2.3194,
-      42.3946
+      2.2819,
+      42.4274
      ],
      [
       3,
-      1.1925,
-      41.5288
-     ],
-     [
-      3,
-      0.8115,
-      41.3074
-     ],
-     [
-      1,
-      0.811,
-      41.9737
-     ],
-     [
-      1,
-      0.5025,
-      40.5961
+      1.1431,
+      41.4619
      ],
      [
       20,
-      3.0428,
-      41.9024
-     ],
-     [
-      2,
-      0.8326,
-      41.0199
-     ],
-     [
-      2,
-      0.4316,
-      41.4192
-     ],
-     [
-      2,
-      0.7795,
-      41.7293
-     ],
-     [
-      2,
-      1.4828,
-      41.2065
-     ],
-     [
-      1,
-      1.4622,
-      41.7736
-     ],
-     [
-      3,
-      2.6839,
-      41.6788
-     ],
-     [
-      3,
-      2.6301,
-      42.0917
-     ],
-     [
-      20,
-      0.8892,
-      42.378
-     ],
-     [
-      20,
-      1.6842,
-      42.3623
+      1.7564,
+      42.4678
      ],
      [
       20,
@@ -1039,46 +558,101 @@
      ],
      [
       1,
-      1.407,
-      42.0441
+      2.0437,
+      41.9521
      ],
      [
       1,
-      1.9426,
-      41.8245
-     ],
-     [
-      1,
-      2.0404,
-      42.1723
-     ],
-     [
-      1,
-      2.362,
-      41.8496
-     ],
-     [
-      1,
-      2.2562,
-      41.4469
-     ],
-     [
-      1,
-      1.8523,
-      41.5152
+      2.3269,
+      41.6842
      ],
      [
       11,
-      0.9954,
-      42.5814
+      1.0626,
+      42.577
+     ],
+     [
+      2,
+      2.1077,
+      41.3565
+     ],
+     [
+      2,
+      1.7582,
+      41.6671
+     ],
+     [
+      2,
+      1.4788,
+      41.9887
+     ],
+     [
+      2,
+      0.8864,
+      42.0454
+     ],
+     [
+      3,
+      0.5924,
+      41.8083
+     ],
+     [
+      3,
+      0.562,
+      41.4442
+     ],
+     [
+      3,
+      0.8583,
+      41.1142
+     ],
+     [
+      3,
+      0.6116,
+      40.6852
+     ],
+     [
+      12,
+      1.2368,
+      41.9302
+     ],
+     [
+      12,
+      1.2015,
+      41.6102
+     ],
+     [
+      3,
+      1.3247,
+      41.7598
+     ],
+     [
+      2,
+      2.5509,
+      42.074
+     ],
+     [
+      2,
+      2.7739,
+      41.7277
+     ],
+     [
+      1,
+      2.9721,
+      42.3503
+     ],
+     [
+      3,
+      1.4972,
+      42.2468
+     ],
+     [
+      3,
+      0.9244,
+      42.3095
      ]
     ],
     "mar": [
-     [
-      52,
-      0.8822,
-      40.8336
-     ],
      [
       53,
       1.3704,
@@ -1113,6 +687,11 @@
       54,
       3.1838,
       41.7947
+     ],
+     [
+      52,
+      0.8822,
+      40.8336
      ]
     ],
     "vent": [
@@ -1163,6 +742,14 @@
       4,
       3.3425,
       42.0051
+     ],
+     [
+      315,
+      20,
+      3,
+      5,
+      0.6073,
+      40.4638
      ]
     ]
    },
@@ -1173,134 +760,94 @@
     ],
     "cel": [
      [
-      20,
-      0.8076,
-      42.7115
+      27,
+      0.8649,
+      42.6829
      ],
      [
-      1,
-      2.9806,
-      42.3911
-     ],
-     [
-      1,
-      2.8778,
-      41.7797
-     ],
-     [
-      1,
-      2.4881,
-      41.7456
-     ],
-     [
-      20,
-      1.3937,
-      42.5671
-     ],
-     [
-      3,
-      2.357,
-      42.3453
-     ],
-     [
-      3,
-      1.8213,
-      42.4126
-     ],
-     [
-      1,
-      1.938,
-      42.0998
-     ],
-     [
-      2,
-      1.323,
-      41.4153
-     ],
-     [
-      2,
-      1.9897,
-      41.8306
-     ],
-     [
-      3,
-      2.5036,
-      42.0378
-     ],
-     [
-      3,
-      1.5833,
-      41.2205
+      32,
+      0.5156,
+      41.7012
      ],
      [
       4,
-      0.1813,
-      40.7745
+      1.8661,
+      42.3392
+     ],
+     [
+      4,
+      1.6798,
+      41.6598
+     ],
+     [
+      4,
+      1.6876,
+      41.2743
+     ],
+     [
+      32,
+      1.1149,
+      41.1342
+     ],
+     [
+      32,
+      1.0428,
+      41.5956
+     ],
+     [
+      30,
+      1.3313,
+      42.0738
+     ],
+     [
+      4,
+      1.8284,
+      41.9698
+     ],
+     [
+      4,
+      1.327,
+      42.4262
+     ],
+     [
+      32,
+      0.5121,
+      40.6381
+     ],
+     [
+      32,
+      0.4268,
+      41.1595
+     ],
+     [
+      30,
+      0.8294,
+      42.1986
      ],
      [
       21,
-      0.6968,
-      40.7419
+      2.3685,
+      41.6005
      ],
      [
       21,
-      0.3777,
-      41.1206
-     ],
-     [
-      21,
-      0.9905,
-      41.0889
-     ],
-     [
-      21,
-      0.4885,
-      41.6518
+      2.3611,
+      42.3385
      ],
      [
       3,
-      0.7993,
-      42.0106
+      3.0811,
+      42.343
      ],
      [
       3,
-      1.1113,
-      41.6967
+      3.0142,
+      41.8859
      ],
      [
-      3,
-      0.7928,
-      41.3386
-     ],
-     [
-      2,
-      0.8323,
-      42.3416
-     ],
-     [
-      2,
-      1.3924,
-      42.2077
-     ],
-     [
-      2,
-      1.4381,
-      41.8558
-     ],
-     [
-      2,
-      2.2306,
-      41.5004
-     ],
-     [
-      2,
-      1.7397,
-      41.5016
-     ],
-     [
-      2,
-      2.9333,
-      42.0812
+      21,
+      2.4605,
+      41.9948
      ]
     ],
     "mar": [
@@ -1353,14 +900,6 @@
     "vent": [
      [
       315,
-      30,
-      5,
-      7,
-      3.3897,
-      42.4786
-     ],
-     [
-      315,
       25,
       4,
       6,
@@ -1393,20 +932,474 @@
      ],
      [
       315,
-      15,
+      20,
       3,
+      5,
+      3.3294,
+      42.5205
+     ],
+     [
+      270,
+      10,
+      2,
       4,
-      2.3533,
-      41.2492
+      2.3881,
+      41.3132
      ]
     ]
    },
    "textos": {
-    "estatDelCel": "Cel molt ennuvolat o cobert al vessant nord del Pirineu durant tota la jornada, si bé al centre del dia la nuvolositat serà menys abundant i compacta. A la resta del país el cel estarà serè o poc ennuvolat per bandes de núvols alts al matí; a la tarda augmentarà la nuvolositat alta i mitjana i el cel quedarà mig ennuvolat a la meitat oest, localment molt ennuvolat a l'extrem sud. Per altra banda, durant la matinada i primeres hores del matí hi haurà intervals de núvols baixos al sud de la Costa Brava i, al final del dia, al massís del Port.",
-    "precipitacions": "Fins al migdia s'espera precipitació feble o, localment moderada al vessant nord del Pirineu; de manera més dispersa podrà afectar la resta de l'extrem nord de la serralada. A banda, de matinada i durant el matí, no es descarta algun ruixat feble i local a punts del nord del litoral central i sud de la Costa Brava com també als Ports, mentre que al final del dia són possibles a les Terres de l'Ebre. La cota de neu baixarà fins a situar-se al voltant dels 600 metres al Pirineu, i entorn dels 1.000 metres a la resta del país. S'acumularan quantitats de precipitació minses o poc abundants, si bé a cotes mitjanes i elevades del vessant nord del Pirineu seran abundants.",
-    "temperatures": "Tant la temperatura mínima com la màxima serà entre lleugerament i moderadament més baixa.",
-    "visibilitat": "La visibilitat serà regular o dolenta a l'extrem nord del Pirineu, i regular a la resta de la serralada. A la resta del territori serà bona o excel·lent.",
-    "vent": "El vent bufarà de components nord i oest. Al terç sud, a cotes altes del Pirineu i a l'extrem nord de l'Empordà, bufarà entre moderat i fort, amb ratxes molt fortes (més de 70 km/h) al Camp de Tarragona i Terres de l'Ebre fins a mig matí. A la resta serà entre fluix i moderat, si bé al nord-est del país hi haurà estones de vent fluix i de direcció variable. Al final del dia el vent de mestral i tramuntana tendirà a bufar fluix amb algun cop moderat als dos extrems del país."
+    "estatDelCel": "Cel molt ennuvolat o cobert al vessant nord del Pirineu durant tota la jornada, si bé al centre del dia la nuvolositat serà menys abundant i compacta. A la resta del país el cel estarà entre poc i mig ennuvolat per bandes de núvols alts al matí, i també per alguns de mitjans al terç oest; a partir de migdia aquesta augmentarà la nuvolositat alta i mitjana d'oest a est i el cel quedarà entre molt ennuvolat i cobert a partir de mitja tarda. Per altra banda, durant la matinada i primeres hores del matí hi haurà intervals de núvols baixos a punts del prelitoral sud i l'altiplà Central.",
+    "precipitacions": "Fins al migdia s'espera precipitació feble o, localment moderada al vessant nord del Pirineu, sobretot a cotes altes; de manera més dispersa podrà afectar la resta de l'extrem nord de la serralada. A partir del final de la tarda arribarà una banda de precipitació també feble per l'oest del país que durant el vespre i la nit s'estendrà per la resta del territori, amb menys probabilitat al quadrant nord-est. La cota de neu rondarà al voltant dels 600 metres al Pirineu; a la resta del país se situarà entorn entre els 800 i 1.000 metres, més elevada al massís del Port. S'acumularan quantitats de precipitació minses o poc abundants, si bé a cotes mitjanes i elevades del vessant nord del Pirineu seran abundants.",
+    "temperatures": "Tant la temperatura mínima com la màxima serà entre lleugerament i moderadament més baixa, amb glaçades en zones elevades.",
+    "visibilitat": "La visibilitat serà regular o dolenta a l'extrem nord del Pirineu, i entre bona i regular a la resta de la serralada. A la resta del territori serà bona o excel·lent, si bé fins a primera hora del matí serà entre regular i dolenta a punts de l'altiplà Central i del prelitoral sud per bancs de boira.",
+    "vent": "El vent bufarà de components nord i oest. Al terç sud, a cotes altes del Pirineu i a l'extrem nord de l'Empordà, bufarà moderat amb cops forts, i amb ratxes molt fortes (més de 70 km/h) al Camp de Tarragona i Terres de l'Ebre fins a mig matí; a la resta bufarà entre fluix i moderat, si bé al nord-est del país i a valls del Prepirineu hi haurà estones de vent fluix i de direcció variable fins a mig matí i a partir del vespre. A partir de la tarda el vent de component nord i oest tendirà a afluixar i al final del dia quedarà fluix amb algun cop moderat."
+   }
+  },
+  {
+   "data": "2027-01-04",
+   "mati": {
+    "tendencia": [
+     "tn",
+     -1
+    ],
+    "cel": [
+     [
+      3,
+      0.8407,
+      42.4032
+     ],
+     [
+      20,
+      0.2537,
+      40.8487
+     ],
+     [
+      3,
+      0.6967,
+      41.2494
+     ],
+     [
+      3,
+      1.285,
+      41.6342
+     ],
+     [
+      1,
+      1.6163,
+      41.2421
+     ],
+     [
+      1,
+      2.1826,
+      41.4734
+     ],
+     [
+      1,
+      2.988,
+      42.3244
+     ],
+     [
+      1,
+      1.7778,
+      41.971
+     ],
+     [
+      1,
+      1.3376,
+      42.1527
+     ],
+     [
+      1,
+      3.0609,
+      41.9684
+     ],
+     [
+      1,
+      0.7438,
+      41.9938
+     ],
+     [
+      1,
+      1.828,
+      41.6465
+     ],
+     [
+      11,
+      1.1931,
+      41.9112
+     ],
+     [
+      12,
+      2.0415,
+      41.8774
+     ],
+     [
+      12,
+      0.9996,
+      41.495
+     ],
+     [
+      3,
+      2.5417,
+      42.0071
+     ],
+     [
+      3,
+      2.632,
+      41.7045
+     ],
+     [
+      1,
+      0.5131,
+      41.5736
+     ],
+     [
+      1,
+      0.6775,
+      40.6628
+     ],
+     [
+      1,
+      1.1422,
+      41.1173
+     ],
+     [
+      27,
+      0.8513,
+      42.7138
+     ],
+     [
+      26,
+      1.3462,
+      42.6339
+     ],
+     [
+      26,
+      1.8563,
+      42.4694
+     ],
+     [
+      20,
+      2.3402,
+      42.4292
+     ],
+     [
+      11,
+      1.0503,
+      42.5576
+     ],
+     [
+      3,
+      2.0986,
+      42.1742
+     ]
+    ],
+    "mar": [
+     [
+      54,
+      3.3692,
+      42.1011
+     ],
+     [
+      53,
+      3.1243,
+      41.628
+     ],
+     [
+      53,
+      2.5757,
+      41.3188
+     ],
+     [
+      53,
+      1.892,
+      41.138
+     ],
+     [
+      53,
+      1.2702,
+      40.9596
+     ],
+     [
+      53,
+      0.8839,
+      40.5401
+     ]
+    ],
+    "vent": [
+     [
+      315,
+      15,
+      3,
+      4,
+      0.6237,
+      40.4383
+     ],
+     [
+      0,
+      20,
+      3,
+      5,
+      3.4189,
+      42.3952
+     ],
+     [
+      315,
+      5,
+      2,
+      3,
+      3.3197,
+      41.8614
+     ],
+     [
+      null,
+      null,
+      2,
+      3,
+      2.8782,
+      41.5258
+     ],
+     [
+      315,
+      25,
+      4,
+      6,
+      0.9774,
+      40.8657
+     ],
+     [
+      270,
+      10,
+      2,
+      4,
+      1.5681,
+      41.0618
+     ],
+     [
+      225,
+      5,
+      2,
+      3,
+      2.2645,
+      41.2666
+     ]
+    ]
+   },
+   "tarda": {
+    "tendencia": [
+     "tx",
+     1
+    ],
+    "cel": [
+     [
+      2,
+      0.4108,
+      41.2819
+     ],
+     [
+      2,
+      0.59,
+      41.7649
+     ],
+     [
+      1,
+      1.7315,
+      42.0696
+     ],
+     [
+      1,
+      2.9955,
+      42.3575
+     ],
+     [
+      1,
+      2.2066,
+      41.9086
+     ],
+     [
+      1,
+      1.6967,
+      41.6011
+     ],
+     [
+      1,
+      1.406,
+      41.1898
+     ],
+     [
+      3,
+      2.2716,
+      42.3747
+     ],
+     [
+      20,
+      1.2984,
+      42.659
+     ],
+     [
+      20,
+      1.7125,
+      42.4772
+     ],
+     [
+      1,
+      2.1367,
+      41.3742
+     ],
+     [
+      3,
+      0.2917,
+      40.7232
+     ],
+     [
+      1,
+      0.7063,
+      40.6661
+     ],
+     [
+      1,
+      0.7743,
+      41.0144
+     ],
+     [
+      1,
+      1.0273,
+      41.5478
+     ],
+     [
+      1,
+      1.2125,
+      42.0079
+     ],
+     [
+      3,
+      3.0216,
+      41.8979
+     ],
+     [
+      4,
+      0.8073,
+      42.6909
+     ],
+     [
+      1,
+      0.7842,
+      42.2885
+     ],
+     [
+      1,
+      1.3761,
+      42.3425
+     ],
+     [
+      1,
+      2.5505,
+      42.1273
+     ],
+     [
+      3,
+      2.5686,
+      41.6464
+     ]
+    ],
+    "mar": [
+     [
+      55,
+      3.4429,
+      42.0623
+     ],
+     [
+      54,
+      3.0803,
+      41.639
+     ],
+     [
+      53,
+      2.5536,
+      41.3554
+     ],
+     [
+      53,
+      1.9579,
+      41.1203
+     ],
+     [
+      53,
+      1.2853,
+      40.936
+     ],
+     [
+      53,
+      0.8977,
+      40.5605
+     ]
+    ],
+    "vent": [
+     [
+      315,
+      15,
+      3,
+      4,
+      2.2664,
+      41.1875
+     ],
+     [
+      0,
+      25,
+      4,
+      6,
+      3.4335,
+      42.3511
+     ],
+     [
+      0,
+      10,
+      2,
+      4,
+      3.3195,
+      41.8338
+     ],
+     [
+      null,
+      null,
+      2,
+      3,
+      2.8417,
+      41.4817
+     ],
+     [
+      315,
+      20,
+      3,
+      5,
+      1.6407,
+      41.0737
+     ],
+     [
+      315,
+      20,
+      3,
+      5,
+      0.6214,
+      40.4733
+     ],
+     [
+      315,
+      25,
+      4,
+      6,
+      1.014,
+      40.8553
+     ]
+    ]
+   },
+   "textos": {
+    "estatDelCel": "Al principi de la matinada el cel estarà molt ennuvolat o cobert. A partir de llavors la nuvolositat minvarà ràpidament fins a quedar serè a partir de mig matí, si bé encara romandrà molt ennuvolat o cobert al vessant nord del Pirineu fins al vespre, i entre poc i mig ennuvolat a punts del nord-est i del prelitoral sud. A banda fins a mig matí hi haurà alguns estrats baixos a l'est del Pla de Lleida i a l'altiplà Central. Independentment, a la tarda hi haurà núvols baixos al nord del litoral central i al sud de la Costa Brava.",
+    "precipitacions": "Durant la matinada és probable precipitació feble a qualsevol punt del país que al llarg del dia quedarà restringida al vessant nord del Pirineu; independentment, durant la tarda és possible algun ruixat aïllat entre el nord de la costa central i el sud de la Costa Brava. S'acumularan quantitats minses de precipitació, tret del vessant nord on podran ser puntualment poc abundants. La cota de neu voltarà entre 800 i els 1.000 metres de matinada, i la resta del jorn entorn dels 1.000 metres.",
+    "temperatures": "La temperatura mínima baixarà, amb glaçades a molts punts del país. En canvi, la màxima pujarà lleugerament, excepte al terç nord on serà similar.",
+    "visibilitat": "La visibilitat serà bona o excel·lent, tret del vessant nord del Pirineu on serà regular o dolenta, sobretot a cotes mitjanes i altes. Fins a mig matí també pot ser entre regular i dolenta per bancs de boira a punts de l'est del Pla de Lleida i a l'altiplà Central.",
+    "vent": "El vent bufarà entre fluix i moderat de component nord i oest; hi haurà cops entre forts i molt forts al terç sud, a cotes altes del Pirineu i a l'Empordà. A l'interior del quadrant nord-est, al nord del litoral i prelitoral central i al sud de la Costa Brava, el vent quedarà fluix i de direcció variable."
    }
   }
  ]
